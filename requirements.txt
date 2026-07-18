@@ -1,0 +1,27 @@
+# Core LangChain
+langchain>=1.0.0
+langchain-core
+
+# Model providers used in class
+langchain-google-genai
+langchain-groq
+
+# LangGraph (for upcoming sections)
+langgraph
+
+# Environment variables
+python-dotenv
+
+# Jupyter notebook support in VS Code
+ipykernel
+jupyter
+
+# Optional but useful for agent debugging/tracing
+langsmith
+
+# For LangGraph checkpointing demos
+langgraph-checkpoint-sqlite
+
+# For Deep Agents section
+deepagents
+
